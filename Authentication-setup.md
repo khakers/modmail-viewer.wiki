@@ -1,7 +1,5 @@
 # Setup procedure
 
-## Discord Developer portal
-
 1. Navigate to the [Discord Developer Portal](https://discord.com/developers/applications/)
 2. Open the application you created for modmail (or an application of your choice)
 3. open the OAuth2 section
