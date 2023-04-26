@@ -6,7 +6,7 @@
 
 _Modmail-Viewer_ uses a Role Based Access Control system (RBAC) with the same roles as your modmail bot. For instance, if you assign a user to the Administrator role with modmail, your _Modmail-Viewer_ frontend will reflect this and grant you access to administrator only pages. _Modmail-Viewer_ will always use your highest available role.
 
-In order to grant a user access to _Modmail-Viewer_, you must first assign them a role, either by manualyl assigning a role to their discord account, or by giving them a *Discord Role* which has been set as having a certain modmail role (i.e a Discord role named "supporter" which you have added to the supporter role group via `?permissions add level supporter @supporter`). 
+In order to grant a user access to _Modmail-Viewer_, you must first assign them a role, either by manually assigning a role to their discord account, or by giving them a *Discord Role* which has been set as having a certain modmail role (i.e a Discord role named "supporter" which you have added to the supporter role group via `?permissions add level supporter @supporter`). 
 
 Some endpoints (most API endpoints) require at least admin level permissions. Most of these endpoints do not function when authentication is disabled to prevent easy abuse.
 
