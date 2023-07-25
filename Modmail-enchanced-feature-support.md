@@ -37,7 +37,7 @@ Here's a brief highlight of changes:
 * Replies in Modmail threads actually work
 * An included Logviewer plugin (with oauth2, slightly more features, and security fixes), if you decide not to use modmail-viewer.
 * Title and NSFW commands will immediately update the database with the new changes.
-* 
+* Genesis message errors when a user with no roles creates a modmail thread.
 
 ### Other
 
