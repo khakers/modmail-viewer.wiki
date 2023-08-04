@@ -4,7 +4,12 @@
 
 Many new features of Modmail-Viewer are not functional with the mainline Modmail bot. In order to gain enhanced feature support, you'll need to use [raidensakura/modmail](https://github.com/raidensakura/modmail). This is a hard fork of Modmail with many fixes, new features, and some codebase refactors.
 
-**Enhanced Feature Support** consists of features that are do not exist in Mainline Modmail, but enhance the functionality and integration of modmail-viewer. For various reasons they were unlikely to be merged into mainline, either do to scope, or the pace of development in mainline modmail.
+**Enhanced Feature Support** consists of features that are do not exist in Mainline Modmail, but enhance the functionality and integration of modmail-viewer. For various reasons they were unlikely to be merged into mainline, either due to scope, or the pace of development in mainline modmail.
+
+## Enhanced Features
+* Functional attachment type detection (modmail does not detect images properly)
+* Copy Discord URLs for direct messaged
+* Modmail Audit logging
 
 ## Migrating
 
