@@ -8,8 +8,8 @@ Many new features of Modmail-Viewer are not functional with the mainline Modmail
 
 ## Enhanced Features
 * Functional attachment type detection (modmail does not detect images properly)
-* Copy Discord URLs for direct messaged
-* Modmail Audit logging
+* Copy Discord URLs for direct messages
+* Modmail command Audit logging
 
 ## Migrating
 
