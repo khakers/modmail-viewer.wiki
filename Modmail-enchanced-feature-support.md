@@ -1,5 +1,5 @@
 > **Warning**
-> This page is written for functionality scheduled for  v1.0.0 and above, which is only available the the develop branch.
+> This page is written for functionality scheduled for Modmail-Viewer v1.0.0 and above, which is only available the the develop branch.
 > Additionally, none of the features in [raidensakura/modmail](https://github.com/raidensakura/modmail) have been merged into stable and released.
 
 Many new features of Modmail-Viewer are not functional with the mainline Modmail bot. In order to gain enhanced feature support, you'll need to use [raidensakura/modmail](https://github.com/raidensakura/modmail). This is a hard fork of Modmail with many fixes, new features, and some codebase refactors.
