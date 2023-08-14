@@ -5,7 +5,7 @@
 
 ### Logviewer
 
-[Logviewer](https://github.com/modmail-dev/modmail) is the official web frontend solution for modmail created by the same developers. You will receive official support from the modmail discord.
+[Logviewer](https://github.com/modmail-dev/logviewer) is the official web frontend solution for modmail created by the same developers. You will receive official support from the modmail discord.
 
 ### Modmail-viewer
 
@@ -19,9 +19,9 @@ modmail-viewer may be a good solution if you:
 * want authentication by default
 * want software with stricter versioning
 * more powerful features
-* have issues with unfixed logviewer bugs
+* have issues with unfixed logviewer bugs (videos, markdown, typeface, image loading, [nearly every issue listed here](https://github.com/modmail-dev/logviewer/issues) or missing features
 * can accept a more involved setup
-* need features like browsing historical logs from the web
+* need features like browsing historical logs or text search from the web
 * can accept community support
 * already use docker to run logviewer and/or modmail bot
 
