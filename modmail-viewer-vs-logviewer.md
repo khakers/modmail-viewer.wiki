@@ -24,6 +24,9 @@ modmail-viewer may be a good solution if you:
 * need features like browsing historical logs or text search from the web
 * can accept community support
 * already use docker to run logviewer and/or modmail bot
+* want to report messages to discord*
+
+*[Enhanced feature support](https://github.com/khakers/modmail-viewer/wiki/Modmail-enchanced-feature-support) required in modmail.
 
 ### When shouldn't I use modmail-viewer
 modmail-viewer may not be a good solution if you:
