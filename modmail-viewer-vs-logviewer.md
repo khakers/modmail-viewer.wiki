@@ -36,4 +36,4 @@ modmail-viewer may not be a good solution if you:
 
 ## Migrating
 
-Modmail-viewer and logviewer are at their simplest cross compatible. You *could* run both programs at the same time, or swap between them as desired. Modmail-viewer uses the same http endpoint to serve logs as logviewer, so all your previous URLs will still be valid barring any other changes on your end.
+Modmail-viewer and logviewer are at their simplest cross compatible. You *could* run both programs at the same time, or swap between them as desired. Modmail-viewer uses the same http endpoint to serve logs as logviewer, so all your previous URLs will still be valid barring any other changes on your end. e.g. https://example.com/logs/982ty174 will work exactly the same on both logviewer and modmail-viewer
