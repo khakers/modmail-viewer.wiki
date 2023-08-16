@@ -15,6 +15,9 @@ Below is a table describing the minimum
 | /logout        | Anyone        |
 | /              | Supporter     |
 | /logs/{id}     | Supporter     |
+| /dashboard     | Supporter     |
+| /admin         | Administrator |
+| /audit/{id}    | Administrator |
 | /api/logs/{id} | Supporter     |
 | /api/config    | Moderator     |
 | /api/logs      | Administrator |
