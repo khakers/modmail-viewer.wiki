@@ -19,7 +19,7 @@ modmail-viewer may be a good solution if you:
 * want authentication by default
 * want software with stricter versioning
 * more powerful features
-* have issues with unfixed logviewer bugs (videos, markdown, typeface, image loading, [nearly every issue listed here](https://github.com/modmail-dev/logviewer/issues)) or missing features
+* have issues with unfixed logviewer bugs (videos, markdown, typeface, image loading, [nearly every issue listed here](https://github.com/modmail-dev/logviewer/issues) has been addressed in modmail-viewer) or missing features
 * can accept a more involved setup
 * need features like browsing historical logs or text search from the web
 * can accept community support
