@@ -24,11 +24,10 @@ Below is a table describing the minimum
 
 # Quirks
 
+> NOTE: I will be rewriting authentication entirely for v1. The rewrite will resolve these quirks and allow revocation of tokens (in case of session hijacking, for instance).
+
 There are some potentially important quirks you should keep in mind when configuring your users' permissions.
 1. A user's *Discord roles* are stored within their auth token (a JWT) after login. This means that if you change a user's Discord roles (for instance, making them a moderator), they will need to log out of and back into _Modmail-Viewer_ to gain their new permissions. Modmail roles manually assigned to users are not subject to this.
 2. The modmail config may take up to 5 minutes to update. 
 3. Auth tokens are stateless and not easily revocable. (you may rotate your secret key to invalidate all granted tokens)
 4. Authentication is valid for 3 hours from login.
-
-I am looking to fix most (1, 3, & 4) of these issues for v1.0 with a major refactor of the auth system
-
