@@ -34,6 +34,10 @@ modmail-viewer may not be a good solution if you:
 * Already have premium modmail and don't need extra features
 * Want official support for your installation
 
+### Opinion
+
+It is my view that logviewer is functionally abandoned. It receives no active updates, and contains a large amount of unfixed bugs (see issues tracker) and contains known unpatched security vulnerabilities. It also paywalls what I view as basic features (auth) behind a patreon subscription for no noticeable benefit to development.
+
 ## Migrating
 
 Modmail-viewer and logviewer are at their simplest cross compatible. You *could* run both programs at the same time, or swap between them as desired. Modmail-viewer uses the same http endpoint to serve logs as logviewer, so all your previous URLs will still be valid barring any other changes on your end. e.g. https://example.com/logs/982ty174 will work exactly the same on both logviewer and modmail-viewer
