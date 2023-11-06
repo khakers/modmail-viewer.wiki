@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This information is out of date. Currents plans are to maintain an exclusive fork 'OpenModmail' further designed around compatibility with modmail-viewer based on the changes mentioned here.
+
 > **Warning**
 > This page is written for functionality scheduled for Modmail-Viewer v1.0.0 and above, which is only available the the develop branch.
 > Additionally, none of the features in [raidensakura/modmail](https://github.com/raidensakura/modmail) have been merged into stable and released.
