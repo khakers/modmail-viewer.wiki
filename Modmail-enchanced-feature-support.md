@@ -1,9 +1,9 @@
 > [!IMPORTANT]  
 > This information is out of date. Currents plans are to maintain an exclusive fork [OpenModmail](https://github.com/khakers/OpenModmail) further designed around compatibility with modmail-viewer based on the changes mentioned here. [raidensakura/modmail](https://github.com/raidensakura/modmail) also exists and contains many of the changes and a number of others.
 
-> **Warning**
+> [!Warning]
 > This page is written for functionality scheduled for Modmail-Viewer v1.0.0 and above, which is only available the the develop branch.
-> Additionally, none of the features in [raidensakura/modmail](https://github.com/raidensakura/modmail) have been merged into stable and released.
+> Additionally, none of the features in [OpenModmail](https://github.com/khakers/OpenModmail) have been merged into stable and released. Many are available in [raidensakura/modmail](https://github.com/raidensakura/modmail)
 
 Many new features of Modmail-Viewer are not functional with the mainline Modmail bot. In order to gain enhanced feature support, you'll need to use [raidensakura/modmail](https://github.com/raidensakura/modmail). This is a hard fork of Modmail with many fixes, new features, and some codebase refactors.
 
